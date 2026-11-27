@@ -172,8 +172,10 @@
 
   function renderStatic() {
     const d = config.dropoff;
-    $('dropoff').replaceChildren(h('strong', null, 'Drop-off: '), d.text + ' Questions? ',
-      h('a', { href: 'mailto:' + d.contact }, d.contact), '.');
+    $('dropoff').replaceChildren(
+      h('strong', null, 'Where and when to drop off'),
+      ...d.lines.map((t) => h('p', null, t)),
+      h('p', null, 'Questions? ', h('a', { href: 'mailto:' + d.contact }, d.contact), '.'));
   }
 
   function render() {

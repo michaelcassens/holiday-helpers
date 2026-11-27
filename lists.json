@@ -1,7 +1,12 @@
 {
   "title": "Holiday Helpers Gift Drive",
   "dropoff": {
-    "text": "VolunteerUM holiday party and gift drop-off: Tuesday, December 8, 3–5 p.m., DHC Lounge.",
+    "lines": [
+      "You can also find the wish lists and boxes for donations to these three entities in the SAGD office, FA 305.",
+      "Please cross off the item(s) you donate from the appropriate list(s) in the SAGD office, so we don’t double up on any items.",
+      "Please drop off your donations by 12/8 at noon.",
+      "VolunteerUM will also host a holiday party and gift drop-off on Tuesday, December 8, 3–5 p.m., in the DHC Lounge."
+    ],
     "contact": "bonnie.moore@mso.umt.edu"
   },
   "lists": [

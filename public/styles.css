@@ -44,6 +44,7 @@ h1 { margin: 0 0 8px; line-height: 1.05; font-family: Georgia, "Times New Roman"
 @media (prefers-reduced-motion: reduce) { .live.on .dot { animation: none; } html { scroll-behavior: auto; } }
 
 .dropoff { margin: 16px 0; padding: 12px 14px; background: var(--paper); border: 1px solid var(--line); border-left: 6px solid var(--orange); border-radius: 8px; font-size: .95rem; }
+.dropoff p { margin: 6px 0 0; }
 .dropoff a { color: var(--maroon); font-weight: 600; }
 
 .tabs { display: flex; gap: 8px; margin: 8px 0 16px; flex-wrap: wrap; }
